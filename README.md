@@ -1,6 +1,7 @@
 # Book Management Backend
 
 Мини-бэкенд для управления книгами на Spring Boot.
+Автор: Ильвир Низаев
 
 ---
 
